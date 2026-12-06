@@ -1,16 +1,33 @@
-## Hi there 👋
+# Pierluigi Salvatori
 
-<!--
-**pierluigisalvatori/pierluigisalvatori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Economics Student | AI & Technological Innovation
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an Economics student passionate about artificial
+intelligence, business strategy and technological innovation.
+
+Alongside my academic studies, I compete as a football
+player in the Italian fifth division.
+
+## Currently Learning
+
+- Python
+- SQL
+- Applied Statistics
+- Data Analytics
+
+## Certifications
+
+- Google AI Professional Certificate — 2026
+
+## Interests
+
+- Artificial Intelligence
+- Business and Economics
+- Technological Innovation
+- Entrepreneurship
+
+## Connect with Me
+
+[LinkedIn](https://it.linkedin.com/in/pierluigi-salvatori-b30817342)
